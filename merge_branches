@@ -1,0 +1,10 @@
+git checkout main
+Already on 'main'
+Your branch is ahead of 'origin/main' by 2 commits.
+  (use "git push" to publish your local commits)
+
+git merge bug-fix-typo
+Updating b87f65d..e7f351c
+Fast-forward
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)

@@ -1,0 +1,23 @@
+curl -s https://api.github.com/repos/Bahri249/mcino-Introduction-to-Git-and-GitHub/pulls/1
+{
+  "number": 1,
+  "state": "open",
+  "title": "Add change for pull request and revert practice",
+  "head": {
+    "label": "Bahri249:bug-fix-typo",
+    "ref": "bug-fix-typo",
+    "repo": {
+      "full_name": "Bahri249/mcino-Introduction-to-Git-and-GitHub",
+      "fork": true
+    },
+    "sha": "92d9b170ff11ec6074b4c9c80dc34f291e95e91d"
+  },
+  "base": {
+    "label": "Bahri249:main",
+    "ref": "main",
+    "repo": {
+      "full_name": "Bahri249/mcino-Introduction-to-Git-and-GitHub"
+    },
+    "sha": "9d806077b857675003e4e87f1a341476750c9550"
+  }
+}
